@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="zh-TW">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>高一英文單字大富翁</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <audio id="backgroundMusic" src="bgm.mp3" loop preload="auto"></audio>
+    
+    <div class="game-container">
+        <h1>🎲 高一英文學習大富翁 🎲</h1>
+        <div class="controls">
+            <button id="rollDiceBtn">擲骰子</button>
+            <div id="diceResult" class="result-box">點數: -</div>
+            <div id="playerStatus" class="result-box">目前位置: 1 / 46</div>
+            <button id="musicToggleBtn" class="result-box">🔊 開/關音樂</button> 
+        </div>
+
+        <div id="gameBoard" class="board">
+            </div>
+
+        <div id="challengeModal" class="modal">
+            <div class="modal-content">
+                <h2>單字配對挑戰 (中英)</h2>
+                <div id="challengeInstruction">請選擇正確的中文配對：</div>
+                <div id="englishWord" class="word-display"></div>
+                <div id="optionsContainer" class="options-container">
+                    </div>
+                <div id="feedback" class="feedback"></div>
+            </div>
+        </div>
+    </div>
+    
+    <script src="data.js"></script>
+    <script src="script.js"></script>
+</body>
+</html>
